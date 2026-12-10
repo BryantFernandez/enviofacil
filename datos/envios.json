@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "remitente": "Paloma",
+    "destinatario": "Ana",
+    "direccionDestino": "Calle 10, Felipe Carrillo Puerto",
+    "pesoKg": 2.5,
+    "estado": "registrado"
+  },
+  {
+    "id": 2,
+    "remitente": "Paloma",
+    "destinatario": "Ana",
+    "direccionDestino": "Calle 10, Felipe Carrillo Puerto",
+    "pesoKg": 2.5,
+    "estado": "registrado"
+  }
+]
